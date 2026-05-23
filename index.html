@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عماد مصطفى | مصمم ومطور</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Bebas+Neue&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-text">EM</div>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-em">EM</span>
+      <span class="logo-dot">●</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link" data-text="الرئيسية">الرئيسية</a></li>
+      <li><a href="#about" class="nav-link" data-text="عني">عني</a></li>
+      <li><a href="#skills" class="nav-link" data-text="المهارات">المهارات</a></li>
+      <li><a href="#services" class="nav-link" data-text="الخدمات">الخدمات</a></li>
+      <li><a href="#portfolio" class="nav-link" data-text="أعمالي">أعمالي</a></li>
+      <li><a href="#contact" class="nav-link" data-text="تواصل">تواصل</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">الرئيسية</a></li>
+      <li><a href="#about" class="mobile-link">عني</a></li>
+      <li><a href="#skills" class="mobile-link">المهارات</a></li>
+      <li><a href="#services" class="mobile-link">الخدمات</a></li>
+      <li><a href="#portfolio" class="mobile-link">أعمالي</a></li>
+      <li><a href="#contact" class="mobile-link">تواصل</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grain"></div>
+      <div class="hero-circle c1"></div>
+      <div class="hero-circle c2"></div>
+      <div class="hero-circle c3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        متاح للعمل
+      </div>
+
+      <div class="hero-name reveal delay-1">
+        <span class="name-ar">عماد</span>
+        <span class="name-en">EMAD</span>
+      </div>
+      <div class="hero-lastname reveal delay-2">
+        <span class="name-ar">مصطفى</span>
+        <span class="name-en">MUSTAFA</span>
+      </div>
+
+      <div class="hero-roles reveal delay-3">
+        <span class="role-static">أنا </span>
+        <span class="role-dynamic" id="roleDynamic"></span>
+        <span class="role-cursor">|</span>
+      </div>
+
+      <p class="hero-desc reveal delay-4">
+        أحول الأفكار إلى تجارب بصرية استثنائية — من الكود إلى العدسة.
+      </p>
+
+      <div class="hero-cta reveal delay-5">
+        <a href="#portfolio" class="btn btn-primary">
+          <span>استعرض أعمالي</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>تواصل معي</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image reveal delay-3">
+      <div class="image-frame">
+        <div class="image-glow"></div>
+        <img src="./FB_IMG_17785821026384277.jpg" alt="عماد مصطفى" class="profile-img" />
+        <div class="image-border"></div>
+      </div>
+      <div class="floating-tag tag-1">
+        <i class="fab fa-html5"></i> HTML
+      </div>
+      <div class="floating-tag tag-2">
+        <i class="fas fa-camera"></i> Photo
+      </div>
+      <div class="floating-tag tag-3">
+        <i class="fab fa-python"></i> Python
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>مرر للأسفل</span>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span>
+      <span class="stat-label">مشروع منجز</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+      <span class="stat-label">عميل راضٍ</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="3">0</span><span class="stat-plus">+</span>
+      <span class="stat-label">سنوات خبرة</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+      <span class="stat-label">التزام بالجودة</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">من أنا</span>
+        <h2 class="section-title">عماد مصطفى</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-lead">
+            مبدع من السودان، أجمع بين عالم التصميم البصري وعالم البرمجة لأخلق تجارب فريدة لا تُنسى.
+          </p>
+          <p class="about-body">
+            بدأت رحلتي في عالم الفوتوغرافيا والتصميم الجرافيكي، ثم توسعت لتشمل تطوير واجهات المستخدم وصناعة المحتوى الرقمي. أؤمن بأن الجمال والوظيفة وجهان لعملة واحدة.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🎨 إبداع بصري</span>
+            <span class="tag">💻 برمجة</span>
+            <span class="tag">✨ صناعة محتوى</span>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-2">
+            <span>دعنا نتعاون</span>
+            <i class="fas fa-handshake"></i>
+          </a>
+        </div>
+
+        <div class="about-cards reveal-right">
+          <div class="about-card card-design">
+            <div class="card-icon"><i class="fas fa-palette"></i></div>
+            <h3>مصمم جرافيك</h3>
+            <p>تصميم هويات بصرية مميزة وقوالب إبداعية</p>
+          </div>
+          <div class="about-card card-dev">
+            <div class="card-icon"><i class="fas fa-code"></i></div>
+            <h3>مطور فرونت إند</h3>
+            <p>بناء واجهات ويب متجاوبة وعصرية</p>
+          </div>
+          <div class="about-card card-content">
+            <div class="card-icon"><i class="fas fa-video"></i></div>
+            <h3>صانع محتوى</h3>
+            <p>إنتاج محتوى رقمي جذاب ومؤثر</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="skills-bg">
+      <div class="skills-shape s1"></div>
+      <div class="skills-shape s2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">خبراتي</span>
+        <h2 class="section-title">المهارات والأدوات</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon">
+            <i class="fab fa-html5"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon">
+            <i class="fab fa-python"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon ps-icon">PS</div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Photoshop</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="95"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-delay="500">
+          <div class="skill-icon">
+            <i class="fas fa-film"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">صناعة المحتوى</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="88"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+ <!-- TOOLS ORBIT -->
+      <div class="tools-section">
+        <h3 class="tools-title">الأدوات التي أستخدمها</h3>
+        <div class="tools-orbit">
+          <div class="orbit-center">
+            <span>EM</span>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-item" style="--angle:0deg"><div class="tool-bubble"><i class="fab fa-html5"></i><span>HTML</span></div></div>
+            <div class="orbit-item" style="--angle:72deg"><div class="tool-bubble"><i class="fab fa-css3-alt"></i><span>CSS</span></div></div>
+            <div class="orbit-item" style="--angle:144deg"><div class="tool-bubble"><i class="fab fa-python"></i><span>Python</span></div></div>
+            <div class="orbit-item" style="--angle:216deg"><div class="tool-bubble"><span class="tool-ps">PS</span><span>Photoshop</span></div></div>
+            <div class="orbit-item" style="--angle:288deg"><div class="tool-bubble"><i class="fas fa-camera"></i><span>Camera</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ماذا أقدم</span>
+        <h2 class="section-title">خدماتي</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal delay-1">
+          <div class="service-num">01</div>
+          <div class="service-icon"><i class="fas fa-magic"></i></div>
+          <h3>التصميم الجرافيكي</h3>
+          <p>تصميم هويات بصرية، ملصقات، ومنشورات سوشيال ميديا بأسلوب عصري ومميز.</p>
+          <div class="service-tags">
+            <span>هوية بصرية</span>
+            <span>سوشيال</span>
+            <span>طباعة</span>
+          </div>
+          <div class="service-arrow"><i class="fas fa-arrow-left"></i></div>
+        </div>
+
+        <div class="service-card reveal delay-2">
+          <div class="service-num">02</div>
+          <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>تطوير الويب</h3>
+          <p>بناء مواقع ويب متجاوبة وعصرية باستخدام HTML و CSS مع تجربة مستخدم سلسة.</p>
+          <div class="service-tags">
+            <span>HTML/CSS</span>
+            <span>متجاوب</span>
+            <span>حديث</span>
+          </div>
+          <div class="service-arrow"><i class="fas fa-arrow-left"></i></div>
+        </div>
+
+        <div class="service-card reveal delay-3">
+          <div class="service-num">03</div>
+          <div class="service-icon"><i class="fas fa-play-circle"></i></div>
+          <h3>صناعة المحتوى</h3>
+          <p>إنتاج محتوى إبداعي ومتميز لمنصات التواصل الاجتماعي يجذب الجمهور ويزيد التفاعل.</p>
+          <div class="service-tags">
+            <span>سوشيال ميديا</span>
+            <span>ريلز</span>
+            <span>استراتيجية</span>
+          </div>
+          <div class="service-arrow"><i class="fas fa-arrow-left"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">معرض الأعمال</span>
+        <h2 class="section-title">أعمالي</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="design">تصميم</button>
+        <button class="filter-btn" data-filter="web">ويب</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item large" data-category="design">
+          <div class="portfolio-img design-bg-1">
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-cat">تصميم</span>
+                <h4>هوية بصرية متكاملة</h4>
+                <p>تصميم شعار وهوية</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-img web-bg-1">
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-cat">ويب</span>
+                <a href="./portfolio-1.html"><h4>موقع متجاوب</h4></a>
+                <p>HTML & CSS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="design">
+          <div class="portfolio-img design-bg-2">
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-cat">تصميم</span>
+                <h4>تصاميم سوشيال</h4>
+                <p>منشورات إبداعية</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item large" data-category="web">
+          <div class="portfolio-img web-bg-2">
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-cat">ويب</span>
+                <h4>لوحة تحكم</h4>
+                <p>واجهة مستخدم عصرية</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="contact-bg">
+      <div class="contact-shape"></div>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">تواصل معي</span>
+        <h2 class="section-title">لنبدأ مشروعك</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>هل لديك مشروع؟</h3>
+          <p>أنا هنا لمساعدتك في تحويل أفكارك إلى واقع. سواء كان تصوير، تصميم، أو موقع ويب — دعنا نخلق شيئاً رائعاً معاً.</p>
+
+          <div class="contact-items">
+            <a href="mailto:emadmustfa6070@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">البريد الإلكتروني</span>
+                <span class="contact-value">emadmustfa6070@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://wa.me/00249960702159" target="_blank" class="contact-item">
+              <div class="contact-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-detail">
+                <span class="contact-label">واتساب</span>
+                <span class="contact-value">249960702159+</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://wa.me/+249960702159" target="_blank" class="social-btn whatsapp-btn">
+              <i class="fab fa-whatsapp"></i>
+              <span>واتساب</span>
+            </a>
+            <a href="mailto:emadmustfa6070@gmail.com" class="social-btn email-btn">
+              <i class="fas fa-envelope"></i>
+              <span>إيميل</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>الاسم الكامل</label>
+              <input type="text" placeholder="أدخل اسمك" required />
+            </div>
+            <div class="form-group">
+              <label>البريد الإلكتروني</label>
+              <input type="email" placeholder="أدخل بريدك الإلكتروني" required />
+            </div>
+            <div class="form-group">
+              <label>نوع الخدمة</label>
+              <select>
+                <option value="">اختر الخدمة</option>
+                <option>تصميم جرافيك</option>
+                <option>تطوير ويب</option>
+                <option>صناعة محتوى</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>رسالتك</label>
+              <textarea placeholder="أخبرني عن مشروعك..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>إرسال الرسالة</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-em">EM</span>
+        <span class="logo-name">عماد مصطفى</span>
+      </div>
+      <p class="footer-copy">© 2026 عماد مصطفى — جميع الحقوق محفوظة</p>
+      <div class="footer-links">
+        <a href="https://wa.me/+249960702159" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:emadmustfa6070@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
